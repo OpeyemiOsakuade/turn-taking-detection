@@ -213,7 +213,7 @@ turntaking stream --checkpoint runs/hubert/best.pt --int8 \
 
 <!-- The development FPR constraint did not transfer exactly to test. A false-positive clip prediction is an interruption-risk proxy, not a measured real-world interruption. -->
 
-![Reported context–latency trade-off](results/context.png)
+<!-- ![Reported context–latency trade-off](results/context.png) -->
 
 <!-- Median CPU latency for FP32 versus INT8 in the reported controlled benchmark was 1505 ms vs 840 ms; neither met the 200 ms chunk interval. In a 20-clip development pilot, VAD gating with 600 ms pause, 2 s minimum context, and one confident prediction triggered on 1/10 incomplete clips and 9/10 completed clips. These limited observations do not establish true response delay or streaming accuracy. -->
 
@@ -229,6 +229,6 @@ turntaking stream --checkpoint runs/hubert/best.pt --int8 \
 python -m unittest discover -s tests -v
 ```
 
-## Acknowledgements and release notes
+## Acknowledgements
 
 Experiments used pretrained [HuBERT](https://huggingface.co/facebook/hubert-base-ls960), [Silero VAD](https://github.com/snakers4/silero-vad), and [Smart Turn](https://huggingface.co/pipecat-ai/smart-turn-v3).
