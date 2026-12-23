@@ -1,0 +1,10 @@
+model,accuracy,macro_f1,auroc
+Constant class,0.50,0.333333,0.50
+RMS silence,0.57,0.553003,0.568775
+Silero VAD + silence,0.5925,0.532787,0.515575
+Frozen HuBERT + linear,0.84,0.84,0.932525
+Frozen HuBERT + GRU,0.89,0.89,0.9539
+Prosody + GRU,0.8075,0.806861,0.8807
+HuBERT + prosody + GRU,0.90,0.899840,0.94315
+Smart Turn v3.2 (4s),0.9225,0.922418,0.965725
+Smart Turn v3.2 (8s),0.9575,0.957487,0.9858875
