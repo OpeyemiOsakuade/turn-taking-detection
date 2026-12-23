@@ -1,4 +1,3 @@
-"""Manifest validation and optional balanced Smart Turn dataset preparation."""
 import json
 from pathlib import Path
 from collections import Counter

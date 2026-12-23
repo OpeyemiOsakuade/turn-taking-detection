@@ -1,4 +1,4 @@
-"""RMS silence, Silero VAD and published Smart Turn comparison."""
+#RMS silence, Silero VAD and published Smart Turn comparison
 from pathlib import Path
 import numpy as np
 from .data import read_manifest,read_audio
