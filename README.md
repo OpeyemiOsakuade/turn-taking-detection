@@ -185,7 +185,7 @@ turntaking stream --checkpoint runs/hubert/best.pt --int8 \
   --min-context 2 --vad --min-pause 0.6 --consecutive 1 --out runs/trace.csv
 ```
 
-This replays a local recording in 200 ms chunks using only available audio, emits probabilities and decisions with per-inference timings, and skips model calls when the optional VAD gate is closed. It is not a microphone server or production real-time agent.
+<!-- This replays a local recording in 200 ms chunks using only available audio, emits probabilities and decisions with per-inference timings, and skips model calls when the optional VAD gate is closed. It is not a microphone server or production real-time agent. -->
 
 ## Reported results
 
@@ -211,11 +211,11 @@ This replays a local recording in 200 ms chunks using only available audio, emit
 | INT8 | .5 | .870 | .943 | 8.5% | 82.5% |
 | INT8 | dev-selected | .788 | .943 | 5.5% | 64.0% |
 
-The development FPR constraint did not transfer exactly to test. A false-positive clip prediction is an interruption-risk proxy, not a measured real-world interruption.
+<!-- The development FPR constraint did not transfer exactly to test. A false-positive clip prediction is an interruption-risk proxy, not a measured real-world interruption. -->
 
 ![Reported context–latency trade-off](results/context.png)
 
-Median CPU latency for FP32 versus INT8 in the reported controlled benchmark was 1505 ms vs 840 ms; neither met the 200 ms chunk interval. In a 20-clip development pilot, VAD gating with 600 ms pause, 2 s minimum context, and one confident prediction triggered on 1/10 incomplete clips and 9/10 completed clips. These limited observations do not establish true response delay or streaming accuracy.
+<!-- Median CPU latency for FP32 versus INT8 in the reported controlled benchmark was 1505 ms vs 840 ms; neither met the 200 ms chunk interval. In a 20-clip development pilot, VAD gating with 600 ms pause, 2 s minimum context, and one confident prediction triggered on 1/10 incomplete clips and 9/10 completed clips. These limited observations do not establish true response delay or streaming accuracy. -->
 
 ## Repository layout
 
@@ -223,7 +223,7 @@ Median CPU latency for FP32 versus INT8 in the reported controlled benchmark was
 - `tests/`: lightweight metric, policy and manifest tests
 - `results/`: historical aggregate metrics and plots
 - `notebooks/`: lightweight results exploration
-- `docs/EXPERIMENTS.md`: experimental evidence, caveats and roadmap
+<!-- - `docs/EXPERIMENTS.md`: experimental evidence, caveats and roadmap -->
 
 ```bash
 python -m unittest discover -s tests -v
